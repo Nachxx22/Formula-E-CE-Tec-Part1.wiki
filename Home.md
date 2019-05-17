@@ -4,7 +4,7 @@ Puedes encontrar bastante información en la barra de paginas de la Wiki,no olvi
 
 Las paginas se dividen de las siguiente manera:
 * **Información General:**
-En estas paginas encontraras como dice su nombre la información que se toma como general de todo el proyecto por ejemplo, recomendaciones...
+En estas paginas encontraras como dice su nombre la información que se toma como general de todo el proyecto por ejemplo, recomendaciones o una lista de las librerías que utilizamos tanto en Python como en Arduino...
 
 * **Programación:**
 Estas paginas están más dedicadas al código del proyecto, puedes encontrar información sobre los archivos que se utilizaran y como funcionan y que se puede cambiar a cuanto de código para personalizarlo un poco más
