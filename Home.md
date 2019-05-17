@@ -12,7 +12,7 @@ Estas paginas están más dedicadas al código del proyecto, puedes encontrar in
 * **Electrónica:**
 Estas paginas se encontraran todo lo que tenga que ver con Hardware, desde los componentes que necesitaremos utilizar para poder realizar el proyecto hasta como se usaron los pines de algunos componentes en el circuito.
 
-
+Sí ya siente que uso suficiente la Wiki y no necesita más información de la que se encuentra aquí puede regresar al [código](https://github.com/Njdream/Formula-E-CE-Tec-Part1)
 
 ![](https://i.imgur.com/3lcyfyO.png)
 
