@@ -13,3 +13,7 @@ Estas paginas están más dedicadas al código del proyecto, puedes encontrar in
 Estas paginas se encontraran todo lo que tenga que ver con Hardware, desde los componentes que necesitaremos utilizar para poder realizar el proyecto hasta como se usaron los pines de algunos componentes en el circuito.
 
 
+
+![](https://i.imgur.com/3lcyfyO.png)
+
+
