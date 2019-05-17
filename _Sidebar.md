@@ -16,5 +16,5 @@
 
 **Electrónica**
 
-* [Sexto contenido](https://github.com/Njdream/Formula-E-CE-Tec-Part1/wiki/Page-6)
+* [Pines](https://github.com/Njdream/Formula-E-CE-Tec-Part1/wiki/Pines)
 * [Componentes](https://github.com/Njdream/Formula-E-CE-Tec-Part1/wiki/Componentes)
