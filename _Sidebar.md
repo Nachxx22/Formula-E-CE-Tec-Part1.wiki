@@ -11,7 +11,7 @@
 **Programación**
 
 * [TelemetryLog](https://github.com/Njdream/Formula-E-CE-Tec-Part1/wiki/Telemetry-Log)
-* [WiFiClient](https://github.com/Njdream/Formula-E-CE-Tec-Part1/wiki/Page-5)
+* [WiFiClient](https://github.com/Njdream/Formula-E-CE-Tec-Part1/wiki/WiFiClient)
 
 **Electrónica**
 
