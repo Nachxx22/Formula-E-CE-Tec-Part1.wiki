@@ -1,1 +1,3 @@
-WiFiClient es un archivo que esta enlazado a 
+WiFiClient es un archivo que esta enlazado a [TelemetryLog](https://github.com/Njdream/Formula-E-CE-Tec-Part1/wiki/Telemetry-Log)
+
+El WiFiClient se encarga a como dice su nombre trabajar en la parte de red inalambrica, refiriéndose a esto a la conexión del cliente de Python( que utilizamos al abrir el archivo Python de Telemetry Log) el cual esta conectado con el NodeMCU que es el que va a controlar todo el circuito a través de los datos que enviemos a través de una red inalambrica la cual tendremos que poner en las variables SSID para el nombre y Password para la contraseña dependiendo de cuales sea para la red que utilicemos
