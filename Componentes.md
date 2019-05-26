@@ -14,10 +14,11 @@ Componentes para el proyecto:
 * 1 resistencia 100k Ohm
 * 2 resistencias 1k Ohm
 * 1 resistencia 68k Ohm
-* 9 resistencias 220 Ohms
+* 6 resistencias 220 Ohms o 330 ohms
 * Holders para la bateria de 9v y las baterias doble A
 * 4 diodos (1N4001)
-Headers hembras y base para integrado de 18 pines
+* Headers hembras y base para integrado de 18 pines 
+* bateria de 9 voltios y 6 o 5 baterias doble AA de 1.2V o 1.5V 
 
 **IMPORTANTE**
 El componente más esencial será el carro que lleve todo nuestro circuito, este puede ser uno reutilizado que ya tenga motores y usar estos mismos para el circuito o utilizar los nuevos que hemos comprado.
