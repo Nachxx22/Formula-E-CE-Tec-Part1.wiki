@@ -1,3 +1,8 @@
 NodeMCU
 
-Esta sera el archivo que modificaremos más durante el proyecto debido a que crearemos maneras para manejar cada componente dependiendo de lo que necesitemos, este código se tendría que compilar una vez completado y subir a la tarjeta NodeMCU
+La programación del NodeMCU es la que hará funcionar el carro según lo que queramos hacer, dividiremos la programación en 4 partes las cuales serán, para información sobre los pines que utilizamos y un poco sobre todo como lo usamos en la programación se puede revisar la parte [Pines](https://github.com/Njdream/Formula-E-CE-Tec-Part1/wiki/Pines) que esta en la parte de electrónica de la WiKi
+
+* Motores
+* Patrones
+* Luces
+* Datos
