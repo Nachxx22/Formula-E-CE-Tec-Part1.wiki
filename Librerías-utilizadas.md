@@ -8,6 +8,7 @@ Estas son las librerías utilizadas para el proyecto, dándole un click al nombr
 * from [tkinter](https://docs.python.org/2/library/tkinter.html) import messagebox
 * from [tkinter.scrolledtext](https://docs.python.org/3/library/tkinter.scrolledtext.html) as tkscrolled
 * from [WiFiClient](https://github.com/Njdream/Formula-E-CE-Tec-Part1/wiki/WiFiClient) import [NodeMCU](https://github.com/Njdream/Formula-E-CE-Tec-Part1/wiki/NodeMCU)
+* from [socket](https://docs.python.org/3/library/socket.html)
 
 **Arduino**
 * [ESP8266](https://github.com/esp8266/Arduino)
