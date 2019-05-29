@@ -1,3 +1,5 @@
+Estas son las librerías utilizadas para el proyecto, dándole un click al nombre de cada una de ellas se le enviara a la pagina de la librería por si necesita más información del funcionamiento de cada una de ellas
+
 **Python**
 * from [Tkinter](https://docs.python.org/2/library/tkinter.html) import *
 * from [Threading](https://docs.python.org/3/library/threading.html) import Thread
