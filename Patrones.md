@@ -5,3 +5,5 @@ Los patrones están predeterminados, no se puede cambiar la velocidad ni los mov
 1. Especial: Este lo utilizamos no para hacer una forma en concreto si no para ver la mayoría de las funcionalidades del carro las cuales serían avanzar, retroceder, girar a la izquierda y girar a la derecha
 
 Todos los patrones cuentan con luces según el movimiento que estén realizando para poder ver bien hacia donde se esta moviendo debido a que el carro no posee tanto poder en algunos pisos para realizar los giros correctamente o moverse como se esperaba al principio y como lo hacia en un diferente piso donde se realizo las pruebas
+
+[click para volver a NodeMCU](https://github.com/Njdream/Formula-E-CE-Tec-Part1/wiki/NodeMCU)
