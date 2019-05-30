@@ -2,7 +2,7 @@ NodeMCU
 
 La programación del NodeMCU es la que hará funcionar el carro según lo que queramos hacer, dividiremos la programación en 4 partes las cuales serán:
 * [Motores](https://github.com/Njdream/Formula-E-CE-Tec-Part1/wiki/Motores)
-* Patrones
+* [Patrones](https://github.com/Njdream/Formula-E-CE-Tec-Part1/wiki/Patrones)
 * Luces
 * Datos
 
