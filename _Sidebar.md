@@ -6,7 +6,6 @@
 
 * [Librerías Utilizadas](https://github.com/Njdream/Formula-E-CE-Tec-Part1/wiki/Librerías-utilizadas)
 * [Recomendaciones y Restricciones](https://github.com/Njdream/Formula-E-CE-Tec-Part1/wiki/Recomendaciones-y-Restricciones)
-* [Tercer contenido](https://github.com/Njdream/Formula-E-CE-Tec-Part1/wiki/Page-3)
 
 **Programación**
 
